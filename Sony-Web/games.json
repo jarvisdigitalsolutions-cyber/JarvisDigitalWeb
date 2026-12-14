@@ -7,6 +7,29 @@
     "exchangeRateCU": 500,
     "curationHistory": [
       {
+        "timestamp": "2026-12-14T13:00:08.657919",
+        "featured": [
+          "marvel-tokon-fighting-souls",
+          "dragon-quest-vii-reimagined",
+          "life-is-strange-reunion",
+          "dragon-quest-i-ii-hd-2d-remake",
+          "dragon-quest-iii-hd-2d-remake",
+          "saros"
+        ],
+        "premieres": [
+          "assassins-creed-shadows",
+          "death-stranding-2",
+          "007-first-light",
+          "grand-theft-auto-vi"
+        ],
+        "recentReleases": [
+          "bye-sweet-carole",
+          "invincible-vs",
+          "tormented-souls-2",
+          "resident-evil-requiem"
+        ]
+      },
+      {
         "timestamp": "2026-12-07T06:53:25.693754",
         "featured": [
           "gundam-breaker-4",
@@ -766,7 +789,7 @@
         ]
       }
     ],
-    "lastCurated": "2026-12-07T06:53:25.693754",
+    "lastCurated": "2026-12-14T13:00:08.657919",
     "curationSchedule": {
       "current": {
         "timestamp": "2026-06-01T20:04:39.680792",
@@ -827,20 +850,20 @@
     },
     "curationForecast": {
       "week_0": {
-        "timestamp": "2026-12-07T06:53:25.693754",
+        "timestamp": "2026-12-14T13:00:08.657919",
         "featured": [
-          "gundam-breaker-4",
-          "resident-evil-requiem",
-          "phantom-blade-zero",
-          "ninja-gaiden-2-black",
-          "biohazard-re-4",
-          "007-first-light"
+          "marvel-tokon-fighting-souls",
+          "dragon-quest-vii-reimagined",
+          "life-is-strange-reunion",
+          "dragon-quest-i-ii-hd-2d-remake",
+          "dragon-quest-iii-hd-2d-remake",
+          "saros"
         ],
         "premieres": [
-          "chronoscript-the-endless-end",
-          "wolf-among-us-2",
-          "zero-parades",
-          "assassins-creed-shadows"
+          "assassins-creed-shadows",
+          "death-stranding-2",
+          "007-first-light",
+          "grand-theft-auto-vi"
         ],
         "recentReleases": [
           "bye-sweet-carole",
@@ -850,7 +873,7 @@
         ]
       },
       "week_1": {
-        "timestamp": "2026-12-14T06:53:25.693754",
+        "timestamp": "2026-12-21T13:00:08.657919",
         "featured": [
           "little-nightmares-3",
           "code-vein-2",
@@ -860,10 +883,10 @@
           "borderlands-4"
         ],
         "premieres": [
-          "death-stranding-2",
-          "007-first-light",
-          "grand-theft-auto-vi",
-          "marvel-1943-rise-hydra"
+          "marvel-1943-rise-hydra",
+          "marvel-tokon-fighting-souls",
+          "phantom-blade-zero",
+          "wolverine"
         ],
         "recentReleases": [
           "ninja-gaiden-2-black",
@@ -873,7 +896,7 @@
         ]
       },
       "week_2": {
-        "timestamp": "2026-12-21T06:53:25.693754",
+        "timestamp": "2026-12-28T13:00:08.657919",
         "featured": [
           "ea-sports-fc-25",
           "chronoscript-the-endless-end",
@@ -884,9 +907,9 @@
         ],
         "premieres": [
           "assassins-creed-shadows",
-          "marvel-tokon-fighting-souls",
-          "phantom-blade-zero",
-          "wolverine"
+          "death-stranding-2",
+          "007-first-light",
+          "grand-theft-auto-vi"
         ],
         "recentReleases": [
           "bye-sweet-carole",
@@ -950,22 +973,22 @@
           "title": "Catálogo Destacado PS5",
           "description": "Los mejores juegos de PS5",
           "games": [
-            "gundam-breaker-4",
-            "resident-evil-requiem",
-            "phantom-blade-zero",
-            "ninja-gaiden-2-black",
-            "biohazard-re-4",
-            "007-first-light"
+            "marvel-tokon-fighting-souls",
+            "dragon-quest-vii-reimagined",
+            "life-is-strange-reunion",
+            "dragon-quest-i-ii-hd-2d-remake",
+            "dragon-quest-iii-hd-2d-remake",
+            "saros"
           ]
         },
         "premieres": {
           "title": "Estrenos PS5 2026-2027",
           "description": "Próximos lanzamientos en PS5",
           "games": [
-            "chronoscript-the-endless-end",
-            "wolf-among-us-2",
-            "zero-parades",
-            "assassins-creed-shadows"
+            "assassins-creed-shadows",
+            "death-stranding-2",
+            "007-first-light",
+            "grand-theft-auto-vi"
           ]
         },
         "recentReleases": {
@@ -1074,12 +1097,12 @@
           "title": "Catálogo Destacado PS4",
           "description": "Lo mejor de PS4",
           "games": [
-            "gundam-breaker-4",
-            "resident-evil-requiem",
-            "phantom-blade-zero",
-            "ninja-gaiden-2-black",
-            "biohazard-re-4",
-            "007-first-light"
+            "marvel-tokon-fighting-souls",
+            "dragon-quest-vii-reimagined",
+            "life-is-strange-reunion",
+            "dragon-quest-i-ii-hd-2d-remake",
+            "dragon-quest-iii-hd-2d-remake",
+            "saros"
           ]
         },
         "all": {
