@@ -7,6 +7,29 @@
     "exchangeRateCU": 500,
     "curationHistory": [
       {
+        "timestamp": "2026-12-21T04:34:54.682033",
+        "featured": [
+          "little-nightmares-3",
+          "code-vein-2",
+          "fifa-23",
+          "pragmata",
+          "wolf-among-us-2",
+          "borderlands-4"
+        ],
+        "premieres": [
+          "assassins-creed-shadows",
+          "death-stranding-2",
+          "007-first-light",
+          "grand-theft-auto-vi"
+        ],
+        "recentReleases": [
+          "bye-sweet-carole",
+          "invincible-vs",
+          "tormented-souls-2",
+          "resident-evil-requiem"
+        ]
+      },
+      {
         "timestamp": "2026-12-14T13:00:08.657919",
         "featured": [
           "marvel-tokon-fighting-souls",
@@ -789,7 +812,7 @@
         ]
       }
     ],
-    "lastCurated": "2026-12-14T13:00:08.657919",
+    "lastCurated": "2026-12-21T04:34:54.682033",
     "curationSchedule": {
       "current": {
         "timestamp": "2026-06-01T20:04:39.680792",
@@ -850,14 +873,14 @@
     },
     "curationForecast": {
       "week_0": {
-        "timestamp": "2026-12-14T13:00:08.657919",
+        "timestamp": "2026-12-21T04:34:54.682033",
         "featured": [
-          "marvel-tokon-fighting-souls",
-          "dragon-quest-vii-reimagined",
-          "life-is-strange-reunion",
-          "dragon-quest-i-ii-hd-2d-remake",
-          "dragon-quest-iii-hd-2d-remake",
-          "saros"
+          "little-nightmares-3",
+          "code-vein-2",
+          "fifa-23",
+          "pragmata",
+          "wolf-among-us-2",
+          "borderlands-4"
         ],
         "premieres": [
           "assassins-creed-shadows",
@@ -873,14 +896,14 @@
         ]
       },
       "week_1": {
-        "timestamp": "2026-12-21T13:00:08.657919",
+        "timestamp": "2026-12-28T04:34:54.682033",
         "featured": [
-          "little-nightmares-3",
-          "code-vein-2",
-          "fifa-23",
-          "pragmata",
-          "wolf-among-us-2",
-          "borderlands-4"
+          "ea-sports-fc-25",
+          "chronoscript-the-endless-end",
+          "tides-of-tomorrow",
+          "greedfall-the-dying-world",
+          "reanimal",
+          "ea-sports-fc-26"
         ],
         "premieres": [
           "marvel-1943-rise-hydra",
@@ -896,14 +919,14 @@
         ]
       },
       "week_2": {
-        "timestamp": "2026-12-28T13:00:08.657919",
+        "timestamp": "2027-01-04T04:34:54.682033",
         "featured": [
-          "ea-sports-fc-25",
-          "chronoscript-the-endless-end",
-          "tides-of-tomorrow",
-          "greedfall-the-dying-world",
-          "reanimal",
-          "ea-sports-fc-26"
+          "syphon-filter-2",
+          "dragon-age-the-veilguard",
+          "zero-parades",
+          "high-of-life-2",
+          "screamer",
+          "nhl-24"
         ],
         "premieres": [
           "assassins-creed-shadows",
@@ -973,12 +996,12 @@
           "title": "Catálogo Destacado PS5",
           "description": "Los mejores juegos de PS5",
           "games": [
-            "marvel-tokon-fighting-souls",
-            "dragon-quest-vii-reimagined",
-            "life-is-strange-reunion",
-            "dragon-quest-i-ii-hd-2d-remake",
-            "dragon-quest-iii-hd-2d-remake",
-            "saros"
+            "little-nightmares-3",
+            "code-vein-2",
+            "fifa-23",
+            "pragmata",
+            "wolf-among-us-2",
+            "borderlands-4"
           ]
         },
         "premieres": {
@@ -1097,12 +1120,12 @@
           "title": "Catálogo Destacado PS4",
           "description": "Lo mejor de PS4",
           "games": [
-            "marvel-tokon-fighting-souls",
-            "dragon-quest-vii-reimagined",
-            "life-is-strange-reunion",
-            "dragon-quest-i-ii-hd-2d-remake",
-            "dragon-quest-iii-hd-2d-remake",
-            "saros"
+            "little-nightmares-3",
+            "code-vein-2",
+            "fifa-23",
+            "pragmata",
+            "wolf-among-us-2",
+            "borderlands-4"
           ]
         },
         "all": {
